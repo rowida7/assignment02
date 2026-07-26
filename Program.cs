@@ -23,8 +23,20 @@ namespace assignment02
         //{
         //    Console.WriteLine("Book title: " + title);
         //}
+        #region Q4
+        //static void PrintBookTitle(string title)
+        //{
+        //    Console.WriteLine("Book title: " + title);
+        //}
+        #endregion
         #endregion
 
+        #region Q5
+        //static void AddBonusPages(int pages)
+        //{
+        //    pages += 50;
+        //}
+        #endregion
 
         static void Main(string[] args)
         {
@@ -33,7 +45,7 @@ namespace assignment02
             ////the second price(index 1).
             //double[] prices ={ 25.5, 40.0, 33.75 };
             //Console.WriteLine(prices[1]);
-            #endregion 
+            #endregion
 
 
             #region Q2
@@ -64,20 +76,25 @@ namespace assignment02
             #region Q5
             //5 - Write a method AddBonusPages(int pages) that adds 50 to pages. Call it with a variable
             //int pages = 400; and print pages afterward. What do you expect to see, and why?
-            #endregion 
+            //int pages = 400;
+            //AddBonusPages(pages);
+            //Console.WriteLine($"Pages Afterwared: {pages}");
 
-            #region
+
+            #endregion
+
+            #region Q6
             //6 - Write a method ApplyDiscount(double[] prices) that subtracts 5 from prices[0].Call it
             //with double[] prices = { 25.5, 40.0 }; and print prices[0] afterward.What do you expect to
             //see, and why?
             #endregion
 
-            #region
+            #region Q7
             //7 - Rewrite the method from question 5 as AddBonusPagesByRef(ref int pages) using ref.
             //Call it and print pages afterward. How is the result different from question 5 ?
             #endregion
 
-            #region
+            #region Q8
             //8 - Write a method ReplaceArray(ref double[] prices) that replaces prices entirely with a
             //new array { 10.0, 12.5, 15.0 }.Call it with your prices array and print prices.Length
             //afterward.
@@ -85,36 +102,36 @@ namespace assignment02
 
 
             //String Questions:
-            #region
+            #region Q1 string
             //1 - Declare string title = "clean code";. Call title.ToUpper() and store it in a new variable upperTitle.
             //Print both title and upperTitle to show that title did not change.
             #endregion
 
-            #region
+            #region Q2 string
             //2 - Declare two separate string variables, both set to the literal
             //"Clean Code".Use ReferenceEquals() to check if they point to the same object in memory.
             #endregion
 
-            #region
+            #region Q3 string
             //3 - Create a StringBuilder, Append() the text "Book List", then Append() " - Updated" onto the same object.
             //Print the final result.
             #endregion
 
-            #region
+            # region Q4 string
             //4 - Using the StringBuilder from the question above, use Replace() to change "Book List" into "Library".
             //Print the result.
             #endregion
 
-            #region
+            #region Q5 string
             //5 - Given string title = "Clean Code"; and int pages = 464;, build the sentence "Book: Clean Code,
             //Pages: 464" using the + operator.
             #endregion
 
-            #region
+            #region Q6 string
             //6 - Build the same sentence as above, but using string interpolation ($"...").
             #endregion
 
-            #region
+            #region Q7 string
             //7 - Build the same sentence again, but using string.Format().
 
             #endregion
