@@ -139,6 +139,11 @@ namespace assignment02
             #region Q1 string
             //1 - Declare string title = "clean code";. Call title.ToUpper() and store it in a new variable upperTitle.
             //Print both title and upperTitle to show that title did not change.
+            //string title = "clean code";
+            //string upperTitle = title.ToUpper();
+            //Console.WriteLine($"title: {title}");
+            //Console.WriteLine($"upperTitle: {upperTitle}");
+
             #endregion
 
             #region Q2 string
