@@ -24,12 +24,7 @@ namespace assignment02
         //{
         //    Console.WriteLine("Book title: " + title);
         //}
-        #region Q4
-        //static void PrintBookTitle(string title)
-        //{
-        //    Console.WriteLine("Book title: " + title);
-        //}
-        #endregion
+
         #endregion
 
         #region Q5
@@ -46,7 +41,11 @@ namespace assignment02
         }
         #endregion
 
-        #region
+        #region Q7
+        //static void AddBonusPagesByRef(ref int pages)
+        //{
+        //    pages += 50;
+        //}
         #endregion
 
         #region
@@ -116,6 +115,10 @@ namespace assignment02
             #region Q7
             //7 - Rewrite the method from question 5 as AddBonusPagesByRef(ref int pages) using ref.
             //Call it and print pages afterward. How is the result different from question 5 ?
+            //int pages = 400;
+            //AddBonusPagesByRef(ref pages);
+            //Console.WriteLine($"Pages Afterwared: {pages}");
+            // it changes the original variable 
             #endregion
 
             #region Q8
