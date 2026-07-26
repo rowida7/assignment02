@@ -182,10 +182,15 @@ namespace assignment02
             #region Q5 string
             //5 - Given string title = "Clean Code"; and int pages = 464;, build the sentence "Book: Clean Code,
             //Pages: 464" using the + operator.
+
+            //string title = "Clean Code";
+            //int pages = 464;
+            //Console.WriteLine("Book:" + title +"Pages:" + pages);
             #endregion
 
             #region Q6 string
             //6 - Build the same sentence as above, but using string interpolation ($"...").
+        
             #endregion
 
             #region Q7 string
