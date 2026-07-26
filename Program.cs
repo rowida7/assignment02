@@ -170,6 +170,13 @@ namespace assignment02
             #region Q4 string
             //4 - Using the StringBuilder from the question above, use Replace() to change "Book List" into "Library".
             //Print the result.
+
+            //StringBuilder sb = new StringBuilder();
+            //sb.Append("Book List");
+            //sb.Append(" - Updated");
+            //sb.Replace("Book List", "Library");
+            //Console.WriteLine(sb);
+
             #endregion
 
             #region Q5 string
