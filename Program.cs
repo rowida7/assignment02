@@ -197,6 +197,9 @@ namespace assignment02
 
             #region Q7 string
             //7 - Build the same sentence again, but using string.Format().
+            //string title = "Clean Code";
+            //int pages = 464;
+            //Console.WriteLine(string.Format("Book:{0}, Pages: {1}", title, pages));
 
             #endregion
 
