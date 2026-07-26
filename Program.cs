@@ -1,10 +1,92 @@
-﻿namespace assignment02
+﻿using System.Drawing;
+using System.Runtime.Intrinsics.X86;
+using static System.Runtime.InteropServices.JavaScript.JSType;
+
+namespace assignment02
 {
     internal class Program
     {
         static void Main(string[] args)
         {
-            
+            #region
+            //-Create a one-dimensional array double[] prices with the values 25.5, 40.0, 33.75. Print
+            //the second price(index 1).
+            double[] prices ={ 25.5, 40.0, 33.75 };
+            Console.WriteLine(prices[1]);
+            #endregion
+            #region
+            //2 - Create a 2x2 multidimensional array int[,] shelfCopies where shelf 0 has 3, 5 copies and
+            //shelf 1 has 1, 4 copies.Print the number of copies on shelf 1, slot 0.
+            #endregion
+
+            #region
+            //3 - Write a method called PrintWelcomeMessage that takes no parameters and prints
+            //"Welcome to the Library!".Call it from Main.
+            #endregion
+
+            #region
+            //4 - Write a method PrintBookTitle(string title) that prints "Book title: " + title.Call it with
+            //"Clean Code".
+            #endregion
+
+            #region
+            //5 - Write a method AddBonusPages(int pages) that adds 50 to pages. Call it with a variable
+            //int pages = 400; and print pages afterward. What do you expect to see, and why?
+            #endregion
+
+            #region
+            //6 - Write a method ApplyDiscount(double[] prices) that subtracts 5 from prices[0].Call it
+            //with double[] prices = { 25.5, 40.0 }; and print prices[0] afterward.What do you expect to
+            //see, and why?
+            #endregion
+
+            #region
+            //7 - Rewrite the method from question 5 as AddBonusPagesByRef(ref int pages) using ref.
+            //Call it and print pages afterward. How is the result different from question 5 ?
+            #endregion
+
+            #region
+            //8 - Write a method ReplaceArray(ref double[] prices) that replaces prices entirely with a
+            //new array { 10.0, 12.5, 15.0 }.Call it with your prices array and print prices.Length
+            //afterward.
+            #endregion
+
+
+            //String Questions:
+            #region
+            //1 - Declare string title = "clean code";. Call title.ToUpper() and store it in a new variable upperTitle.
+            //Print both title and upperTitle to show that title did not change.
+            #endregion
+
+            #region
+            //2 - Declare two separate string variables, both set to the literal
+            //"Clean Code".Use ReferenceEquals() to check if they point to the same object in memory.
+            #endregion
+
+            #region
+            //3 - Create a StringBuilder, Append() the text "Book List", then Append() " - Updated" onto the same object.
+            //Print the final result.
+            #endregion
+
+            #region
+            //4 - Using the StringBuilder from the question above, use Replace() to change "Book List" into "Library".
+            //Print the result.
+            #endregion
+
+            #region
+            //5 - Given string title = "Clean Code"; and int pages = 464;, build the sentence "Book: Clean Code,
+            //Pages: 464" using the + operator.
+            #endregion
+
+            #region
+            //6 - Build the same sentence as above, but using string interpolation ($"...").
+            #endregion
+
+            #region
+            //7 - Build the same sentence again, but using string.Format().
+
+            #endregion
+
         }
     }
 }
