@@ -190,7 +190,9 @@ namespace assignment02
 
             #region Q6 string
             //6 - Build the same sentence as above, but using string interpolation ($"...").
-        
+            //string title = "Clean Code";
+            //int pages = 464;
+            //Console.WriteLine($"Book: {title}, Pages: {pages}");
             #endregion
 
             #region Q7 string
