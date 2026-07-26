@@ -1,4 +1,5 @@
-﻿using System.Drawing;
+﻿using System.Diagnostics;
+using System.Drawing;
 using System.Runtime.Intrinsics.X86;
 using static System.Runtime.InteropServices.JavaScript.JSType;
 
@@ -36,6 +37,25 @@ namespace assignment02
         //{
         //    pages += 50;
         //}
+        #endregion
+
+        #region Q6
+        static void ApplyDiscount(double[] prices)
+        {
+            prices[0] -= 5;
+        }
+        #endregion
+
+        #region
+        #endregion
+
+        #region
+        #endregion
+
+        #region
+        #endregion
+
+        #region
         #endregion
 
         static void Main(string[] args)
@@ -87,6 +107,10 @@ namespace assignment02
             //6 - Write a method ApplyDiscount(double[] prices) that subtracts 5 from prices[0].Call it
             //with double[] prices = { 25.5, 40.0 }; and print prices[0] afterward.What do you expect to
             //see, and why?
+            //double[] prices = { 25.5, 40.0 };
+            //ApplyDiscount(prices);
+            //Console.WriteLine(prices[0]);
+            //why? it changes the original value bcuz it passes a copy of reference to the data in the heap
             #endregion
 
             #region Q7
@@ -117,7 +141,7 @@ namespace assignment02
             //Print the final result.
             #endregion
 
-            # region Q4 string
+            #region Q4 string
             //4 - Using the StringBuilder from the question above, use Replace() to change "Book List" into "Library".
             //Print the result.
             #endregion
