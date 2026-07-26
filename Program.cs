@@ -6,6 +6,17 @@ namespace assignment02
 {
     internal class Program
     {
+
+
+        #region
+        //3 - Write a method called PrintWelcomeMessage that takes no parameters and prints
+        //"Welcome to the Library!".Call it from Main.
+        //static void PrintWelcomeMessage()
+        //{
+        //    Console.WriteLine("Welcome to the Library!");
+        //}
+  
+        #endregion
         static void Main(string[] args)
         {
             #region
@@ -30,6 +41,8 @@ namespace assignment02
             #region
             //3 - Write a method called PrintWelcomeMessage that takes no parameters and prints
             //"Welcome to the Library!".Call it from Main.
+      
+            //PrintWelcomeMessage();
 
             #endregion
 
